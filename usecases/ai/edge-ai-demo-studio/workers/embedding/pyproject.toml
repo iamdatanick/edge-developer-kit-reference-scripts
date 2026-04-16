@@ -12,7 +12,7 @@ dependencies = [
     "openvino-tokenizers==2025.3.0.0rc1",
     "openvino==2025.3.0rc1",
     "nncf>=2.11.0",
-    "sentencepiece==0.2.0",
+    "sentencepiece==0.2.1",
     "transformers<4.54",
     "einops",
     "timm==1.0.15",
@@ -34,7 +34,7 @@ dependencies = [
     "langchainhub==0.1.21",
     # Document Processing
     "unstructured==0.18.3",
-    "pypdf>=6.4.0",
+    "pypdf>=6.10.2",
     # Database and Modeling
     "sqlmodel>=0.0.24",
 ]
