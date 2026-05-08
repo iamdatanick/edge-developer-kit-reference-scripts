@@ -8,12 +8,12 @@ nncf>=2.11.0
 sentence_transformers
 sentencepiece==0.2.0
 openai 
-transformers<4.54
+transformers<5.9
 einops
 torchvision
 timm==1.0.15
-diffusers==0.33.1
+diffusers==0.38.0
 
 fastapi>=0.120.1
 uvicorn[standard]>=0.24.0
-python-multipart>=0.0.6
+python-multipart>=0.0.27
