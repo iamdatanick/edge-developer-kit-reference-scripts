@@ -2,9 +2,9 @@
 
 torch
 torchvision==0.22.0
-diffusers==0.32.1
+diffusers==0.38.0
 invisible-watermark==0.2.0
-transformers==4.53.1
+transformers==5.0.0rc3
 accelerate==1.2.1
 onnx==1.17.0
 peft==0.14.0
