@@ -16,7 +16,7 @@ dependencies = [
     "transformers<4.54",
     "einops",
     "timm==1.0.15",
-    "diffusers==0.33.1",
+    "diffusers==0.38.0",
     # FastAPI and Web Framework
     "fastapi[standard]>=0.120.1",
     # ML and AI Libraries
@@ -34,7 +34,7 @@ dependencies = [
     "langchainhub==0.1.21",
     # Document Processing
     "unstructured==0.18.3",
-    "pypdf>=6.4.0",
+    "pypdf>=6.13.0",
     # Database and Modeling
     "sqlmodel>=0.0.24",
 ]
